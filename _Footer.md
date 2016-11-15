@@ -1,1 +1,1 @@
-Footer
+Le petit pied de page qui fait plaisir
